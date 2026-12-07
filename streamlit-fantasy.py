@@ -408,6 +408,8 @@ else:
 
     st.subheader('Power Rankings')
     st.image('./2026_THG_PWRRNK_W10.png')
+    st.image('./Pwrrnk_Pos_Chart_W10.png')
+    st.image('./Pwrrnk_Pts_Chart_W10.png')
 
     #ONCE I ADD PWR RNK LINE GRAPH, MOVE ALL THESE INTO A DROP DOWN EXCEPT THE MOST RECENT ONE
     st.subheader('Teams of the Week')
