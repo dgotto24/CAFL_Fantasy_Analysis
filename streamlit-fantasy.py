@@ -413,8 +413,8 @@ else:
 
     #ONCE I ADD PWR RNK LINE GRAPH, MOVE ALL THESE INTO A DROP DOWN EXCEPT THE MOST RECENT ONE
     st.subheader('Teams of the Week')
+    st.image('./TOTW_2026_7_W12.png')
     with st.expander('Previous Weeks'):
-        st.image('./TOTW_2026_7_W12.png')
         st.image('./TOTW_2026_7_W11.png')
         st.image('./TOTW_2026_7_W10.png')
         st.image('./TOTW_2026_7_W9.png')
